@@ -21,7 +21,7 @@ setup file nuxt.config.js
 
  setup font roboto
 
-head: {
+`head: {
     title: 'acb-web',
     meta: [
       { charset: 'utf-8' },
@@ -33,13 +33,13 @@ head: {
       {rel: 'stylesheet', href: 'https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Material+Icons'}
     ]
   },
+`
 
-
- setup vendor 
+ `setup vendor 
   build: {
     vendor: ['axios','vuetify'],
 setup plugin
- plugins: ['~plugins/vuetify.js'],
+ plugins: ['~plugins/vuetify.js'],`
 
 
 
