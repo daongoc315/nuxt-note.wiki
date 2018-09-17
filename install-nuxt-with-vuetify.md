@@ -1,7 +1,7 @@
 
 
  install vue cli :
-npm install -g @vue/cli
+npm install -g @vue/cli \n
  install nuxt:
 vue init nuxt-community/starter-template <project-name>
 https://nuxtjs.org/guide/installation/
