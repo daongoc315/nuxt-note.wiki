@@ -35,11 +35,11 @@ setup file nuxt.config.js
   },
 `
 
- `setup vendor 
+ setup vendor 
   build: {
     vendor: ['axios','vuetify'],
 setup plugin
- plugins: ['~plugins/vuetify.js'],`
+ plugins: ['~plugins/vuetify.js'],
 
 
 
