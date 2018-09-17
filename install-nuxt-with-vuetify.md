@@ -1,17 +1,26 @@
 
 
  install vue cli :
-npm install -g @vue/cli \n
+npm install -g @vue/cli
+
  install nuxt:
+
 vue init nuxt-community/starter-template <project-name>
+
 https://nuxtjs.org/guide/installation/
+
  install axios
+
 npm install --save-dev axios
+
  install vuetify
+
 npm install --save-dev vuetify
 
 setup file nuxt.config.js
+
  setup font roboto
+
 head: {
     title: 'acb-web',
     meta: [
