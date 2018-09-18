@@ -16,6 +16,7 @@ $theme := {
   success:     $green.lighten-2
 }
 
+
 // Import Vuetify styling
 @require '~vuetify/src/stylus/main'
 
@@ -27,5 +28,14 @@ in nuxt.config  should add
   css: ['~assets/app.styl'],
 
 
+build: {
+
+    cssSourceMap: false, // add this into the nuxt.config
+
+    extend (config) {
+
+      config.devtool = false
+
+    },
 
 
